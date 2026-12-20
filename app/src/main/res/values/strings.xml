@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Still</string>
+    <string name="guard_label">Still · Focus Guard</string>
+    <string name="guard_description">Keeps Instagram closed except for 10 minutes from 10:30 pm. It only reads which app is on screen, nothing inside it.</string>
+</resources>
